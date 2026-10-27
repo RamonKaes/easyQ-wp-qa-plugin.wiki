@@ -4,7 +4,7 @@
 ## Requirements
 
 - WordPress 6.7 or later
-- PHP 8.4 or later
+- PHP 8.2 or later
 - A block theme such as Twenty Twenty-Five is recommended; classic themes work too
 
 ## Install
