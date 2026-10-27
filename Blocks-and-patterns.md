@@ -1,4 +1,4 @@
-> **Not finished yet.** easyQ is in early development and not ready for live sites. Try it
+> **Not finished yet.** easyQ Q&A is in early development and not ready for live sites. Try it
 > on a test site only.
 
 easyQ has 46 blocks. You find them in the block inserter under **Questions & Answers**. On

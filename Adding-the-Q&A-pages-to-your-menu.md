@@ -1,4 +1,4 @@
-> **Not finished yet.** easyQ is in early development and not ready for live sites. Try it
+> **Not finished yet.** easyQ Q&A is in early development and not ready for live sites. Try it
 > on a test site only.
 
 easyQ adds ready-made links to the Q&A pages to the Navigation block. They point to the

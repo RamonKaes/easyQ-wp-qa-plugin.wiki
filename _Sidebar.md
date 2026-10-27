@@ -1,4 +1,4 @@
-**easyQ** · not finished yet, test sites only
+**easyQ Q&A** · not finished yet, test sites only
 
 - [[Home]]
 - [[Getting started]]

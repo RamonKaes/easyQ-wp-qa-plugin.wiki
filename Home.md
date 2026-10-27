@@ -1,11 +1,11 @@
-Welcome to the easyQ wiki.
+Welcome to the wiki of easyQ Q&A.
 
-easyQ adds a question and answer community to WordPress: visitors ask questions, the
+easyQ Q&A adds a question and answer community to WordPress: visitors ask questions, the
 community answers, comments and votes, and the asker picks the best answer. It brings the
 feature set of [Question2Answer](https://www.question2answer.org/) to WordPress, built
 from blocks and styled by your theme.
 
-> **Not finished yet.** easyQ is in early development and not ready for live sites. Try it
+> **Not finished yet.** easyQ Q&A is in early development and not ready for live sites. Try it
 > on a test site only. Asking, answering, voting, moderation, profiles and all Q&A pages
 > work; the settings screen, emails and notifications, the privacy tools and translations
 > are still to come, see the [phase plan](https://github.com/RamonKaes/easyQ-wp-qa-plugin/blob/main/docs/feature-mapping.md#13-phases).

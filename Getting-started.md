@@ -1,4 +1,4 @@
-> **Not finished yet.** easyQ is in early development and not ready for live sites. Try it
+> **Not finished yet.** easyQ Q&A is in early development and not ready for live sites. Try it
 > on a test site only.
 
 ## Requirements
@@ -9,12 +9,12 @@
 
 ## Install
 
-easyQ is not in the WordPress plugin directory yet. Build the plugin archive from the
+easyQ Q&A is not in the WordPress plugin directory yet. Build the plugin archive from the
 source (see the [README](https://github.com/RamonKaes/easyQ-wp-qa-plugin#development),
 `npm run plugin-zip`), then:
 
 1. Go to **Plugins → Add New Plugin → Upload Plugin** and upload `easyq.zip`.
-2. Activate easyQ. On multisite you can activate it for a single site or the whole
+2. Activate easyQ Q&A. On multisite you can activate it for a single site or the whole
    network.
 
 ## Find the Q&A pages
